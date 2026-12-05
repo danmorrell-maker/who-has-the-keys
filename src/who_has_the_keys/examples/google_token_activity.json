@@ -1,0 +1,38 @@
+{
+  "_comment": "Made-up sample data in the shape of a Reports API token activity response.",
+  "kind": "admin#reports#activities",
+  "items": [
+    {
+      "id": {"time": "2025-03-02T15:04:00Z", "applicationName": "token"},
+      "actor": {"email": "owner@example.org"},
+      "events": [{"type": "auth", "name": "activity", "parameters": [
+        {"name": "client_id", "value": "111111111111-mailtracker.apps.googleusercontent.com"},
+        {"name": "app_name", "value": "Old Email Tracker"}
+      ]}]
+    },
+    {
+      "id": {"time": "2026-11-28T09:30:00Z", "applicationName": "token"},
+      "actor": {"email": "frontdesk@example.org"},
+      "events": [{"type": "auth", "name": "activity", "parameters": [
+        {"name": "client_id", "value": "222222222222-scheduler.apps.googleusercontent.com"},
+        {"name": "app_name", "value": "Meeting Scheduler"}
+      ]}]
+    },
+    {
+      "id": {"time": "2026-12-01T18:12:00Z", "applicationName": "token"},
+      "actor": {"email": "owner@example.org"},
+      "events": [{"type": "auth", "name": "activity", "parameters": [
+        {"name": "client_id", "value": "333333333333-inboxagent.apps.googleusercontent.com"},
+        {"name": "app_name", "value": "Inbox Helper AI"}
+      ]}]
+    },
+    {
+      "id": {"time": "2026-11-30T12:00:00Z", "applicationName": "token"},
+      "actor": {"email": "frontdesk@example.org"},
+      "events": [{"type": "auth", "name": "authorize", "parameters": [
+        {"name": "client_id", "value": "444444444444-pdfsign.apps.googleusercontent.com"},
+        {"name": "app_name", "value": "Quick PDF Signer"}
+      ]}]
+    }
+  ]
+}

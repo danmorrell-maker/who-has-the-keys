@@ -1,0 +1,96 @@
+{
+  "_comment": "Made-up sample data in the shape of Admin SDK tokens.list responses, one per user.",
+  "users": {
+    "owner@example.org": {
+      "kind": "admin#directory#tokenList",
+      "items": [
+        {
+          "kind": "admin#directory#token",
+          "clientId": "111111111111-mailtracker.apps.googleusercontent.com",
+          "displayText": "Old Email Tracker",
+          "anonymous": false,
+          "nativeApp": false,
+          "userKey": "owner@example.org",
+          "scopes": [
+            "https://mail.google.com/",
+            "https://www.googleapis.com/auth/userinfo.email"
+          ]
+        },
+        {
+          "kind": "admin#directory#token",
+          "clientId": "222222222222-scheduler.apps.googleusercontent.com",
+          "displayText": "Meeting Scheduler",
+          "anonymous": false,
+          "nativeApp": false,
+          "userKey": "owner@example.org",
+          "scopes": [
+            "https://www.googleapis.com/auth/calendar.events",
+            "openid",
+            "email"
+          ]
+        },
+        {
+          "kind": "admin#directory#token",
+          "clientId": "333333333333-inboxagent.apps.googleusercontent.com",
+          "displayText": "Inbox Helper AI",
+          "anonymous": true,
+          "nativeApp": false,
+          "userKey": "owner@example.org",
+          "scopes": [
+            "https://www.googleapis.com/auth/gmail.readonly",
+            "https://www.googleapis.com/auth/gmail.send",
+            "https://www.googleapis.com/auth/drive"
+          ]
+        }
+      ]
+    },
+    "frontdesk@example.org": {
+      "kind": "admin#directory#tokenList",
+      "items": [
+        {
+          "kind": "admin#directory#token",
+          "clientId": "222222222222-scheduler.apps.googleusercontent.com",
+          "displayText": "Meeting Scheduler",
+          "anonymous": false,
+          "nativeApp": false,
+          "userKey": "frontdesk@example.org",
+          "scopes": [
+            "https://www.googleapis.com/auth/calendar.events",
+            "openid",
+            "email"
+          ]
+        },
+        {
+          "kind": "admin#directory#token",
+          "clientId": "444444444444-pdfsign.apps.googleusercontent.com",
+          "displayText": "Quick PDF Signer",
+          "anonymous": false,
+          "nativeApp": false,
+          "userKey": "frontdesk@example.org",
+          "scopes": [
+            "https://www.googleapis.com/auth/drive.file",
+            "https://www.googleapis.com/auth/fancy.unlisted.scope"
+          ]
+        }
+      ]
+    },
+    "volunteer@example.org": {
+      "kind": "admin#directory#tokenList",
+      "items": [
+        {
+          "kind": "admin#directory#token",
+          "clientId": "222222222222-scheduler.apps.googleusercontent.com",
+          "displayText": "Meeting Scheduler",
+          "anonymous": false,
+          "nativeApp": false,
+          "userKey": "volunteer@example.org",
+          "scopes": [
+            "https://www.googleapis.com/auth/calendar.events",
+            "openid",
+            "email"
+          ]
+        }
+      ]
+    }
+  }
+}

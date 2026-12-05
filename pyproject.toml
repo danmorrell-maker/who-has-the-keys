@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "who-has-the-keys"
+version = "0.1.0"
+description = "A free, read-only trust check that shows which apps, AI agents and keys can reach a small organization's accounts."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Dan Morrell"}]
+dependencies = []
+
+[project.scripts]
+who-has-the-keys = "who_has_the_keys.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+who_has_the_keys = ["examples/*.json"]

@@ -1,0 +1,38 @@
+{
+  "_comment": "Made-up sample data in the shape of an appInstallations GraphQL response. lastUsed and note are optional extras you can add by hand.",
+  "data": {
+    "shop": {"myshopifyDomain": "example-store.myshopify.com"},
+    "appInstallations": {
+      "nodes": [
+        {
+          "app": {"id": "gid://shopify/App/1001", "title": "Upsell Widget"},
+          "accessScopes": [
+            {"handle": "write_products"},
+            {"handle": "read_orders"},
+            {"handle": "read_customers"},
+            {"handle": "write_script_tags"},
+            {"handle": "write_themes"}
+          ],
+          "lastUsed": "2025-06-15",
+          "note": "Trial from last year. Nobody remembers turning it off."
+        },
+        {
+          "app": {"id": "gid://shopify/App/1002", "title": "Shipping Labels"},
+          "accessScopes": [
+            {"handle": "read_orders"},
+            {"handle": "write_fulfillments"}
+          ],
+          "lastUsed": "2026-12-03"
+        },
+        {
+          "app": {"id": "gid://shopify/App/1003", "title": "Review Requests"},
+          "accessScopes": [
+            {"handle": "read_customers"},
+            {"handle": "read_orders"},
+            {"handle": "read_products"}
+          ]
+        }
+      ]
+    }
+  }
+}

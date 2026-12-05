@@ -1,0 +1,29 @@
+{
+  "_comment": "Made-up sample inventory of AI agents and API keys. Never put the secret key itself in this file, only a description of it.",
+  "keys": [
+    {
+      "name": "Order follow-up agent (Shopify custom app token)",
+      "id": "agent-orders",
+      "owner": "owner@example.org",
+      "scopes": ["read_orders", "read_customers", "write_orders"],
+      "created": "2024-09-01",
+      "last_used": "2026-12-04",
+      "note": "Lives in the agent platform's settings page."
+    },
+    {
+      "name": "Bookkeeping export script (Google service account)",
+      "id": "svc-bookkeeping",
+      "scopes": ["https://www.googleapis.com/auth/spreadsheets"],
+      "created": "2026-02-10",
+      "last_used": "2026-07-01"
+    },
+    {
+      "name": "Newsletter drafting agent",
+      "id": "agent-newsletter",
+      "owner": "volunteer@example.org",
+      "scopes": ["https://www.googleapis.com/auth/drive.file"],
+      "created": "2026-10-20",
+      "last_used": "2026-12-02"
+    }
+  ]
+}
